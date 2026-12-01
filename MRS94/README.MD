@@ -1,0 +1,1 @@
+Séria ML skriptov realizujúcich identifikáciu a riadenie zariadenia FANplant.
