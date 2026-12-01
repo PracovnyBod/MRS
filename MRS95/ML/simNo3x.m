@@ -1,0 +1,122 @@
+clear all; 
+close all;
+clc;
+
+
+
+function dot_y = fcnF(sig_y, sig_u)
+    par_a = 1;
+    par_b = 1;
+    dot_y = - par_a * sig_y + par_b * sig_u;
+end
+
+function u = control_law(sig_w, sig_y)
+    par_r_0 = 1;
+    sig_e = sig_w - sig_y;
+    u = par_r_0 * sig_e;
+end
+
+
+
+% ----------------------------------------------- setup: time constants
+T_s = 0.05;
+T_stop = 5.0;
+
+% ----------------------------------------------- setup: pre-defined signals
+sig_w = 1; 
+
+% ----------------------------------------------- setup: logger
+logger_chunksize = ceil(T_stop/T_s);
+logger_numcols = 3; % [t, u, y]
+logger_data = NaN(logger_chunksize, logger_numcols);
+logger_counter = 1;
+
+
+
+
+% ----------------------------------------------- Krok 0
+% ---------------------- blok časových premenných
+time_elapsed = 0;
+
+% ---------------------- blok riadeného systému
+% výstupy RS: stanovenie hodnôt
+sig_y_k = 0;
+% simulácia RS: inicializácia
+sig_y_sim = 0;
+
+% ---------------------- blok logovania dát
+logger_data(logger_counter, :) = [time_elapsed, NaN, sig_y_k];
+logger_counter = logger_counter + 1;
+
+% ---------------------- blok akčného zásahu
+sig_u = control_law(sig_w, sig_y_k);
+
+
+
+% ----------------------------------------------- Hlavný cyklus
+while time_elapsed < T_stop
+
+    % ---------------------- blok časových premenných
+    time_elapsed = time_elapsed + T_s;
+
+    % ---------------------- blok riadeného systému
+    % vstupy RS: nadobudnutie hodnôt
+    sig_u_k = sig_u;
+    % vstupy RS: zápis hodnôt 
+    % -- sig_u_k je aktuálny vstup simulovaného riadeného systému.
+    % výstupy RS: nadobudnutie hodnôt
+    sig_y_k = sig_y_sim;
+    %%%%%%%%%%%%%%%
+    % simulácia RS: 
+    sig_y_sim = sig_y_sim + fcnF(sig_y_k, sig_u_k) * T_s;
+
+    % ---------------------- blok logovania dát
+    logger_data(logger_counter,:) = [time_elapsed, sig_u_k, sig_y_k];
+    logger_counter = logger_counter + 1;
+
+    % ---------------------- blok akčného zásahu
+    sig_u = control_law(sig_w, sig_y_k);
+
+end
+
+
+
+
+% ----------------------------------------------- Vykreslenie logovaných dát
+plot_t = logger_data(:, 1);
+plot_u = logger_data(:, 2); 
+plot_y = logger_data(:, 3);
+
+
+figure(1)
+subplot(3,1,1)
+plot(plot_t, sig_w * ones(size(plot_t)), '.r', 'MarkerSize', 10);
+subplot(3,1,2)
+plot(plot_t, plot_y, '.b', 'MarkerSize', 10);
+subplot(3,1,3)
+plot(plot_t, plot_u, 'ok', 'MarkerSize', 10);
+
+
+figure(2)
+plot(plot_t, sig_w * ones(size(plot_t)), '.r');
+hold on;
+plot(plot_t, plot_y, '.b');
+plot(plot_t, plot_u, '.k');
+xlabel('čas');
+legend('w(t)', 'y(t)', 'u(t)');
+
+set(gcf, 'Units', 'centimeters', 'Position', [5, 5, 13, 3.5])
+exportgraphics(gcf, 'fig/simNo3xfig2.png', 'Resolution', 200)
+
+
+figure(3)
+plot([0:1:length(plot_t)-1], sig_w * ones(size(plot_t)), '.r');
+hold on;
+plot([0:1:length(plot_t)-1], plot_y, '.b');
+plot([0:1:length(plot_t)-1], plot_u, '.k');
+xlabel('krok');
+xticks(0:1:length(plot_t)-1);
+legend('w(t)', 'y(t)', 'u(t)');
+
+set(gcf, 'Units', 'centimeters', 'Position', [5, 5, 13, 3.5])
+exportgraphics(gcf, 'fig/simNo3xfig3.png', 'Resolution', 200)

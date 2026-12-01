@@ -1,0 +1,1145 @@
+\documentclass[a4paper, 10pt, ]{article}
+
+\input{./COMMONFILES/preamble.tex}
+
+% Balicky specificke pre tento dokument
+\usepackage{dutchcal}
+
+\def\oznacenieCasti{MRS95 - ZS2026}
+
+
+
+
+
+
+\begin{document}
+
+\lstset{style=mystyle}
+
+
+\fontsize{12pt}{22pt}\selectfont
+
+\centerline{\textsf{Modelovanie a riadenie systémov} \hfill \textsf{\oznacenieCasti}}
+
+\fontsize{18pt}{22pt}\selectfont
+
+\begin{flushleft}
+	\textbf{\textsf{Prístup k zostaveniu simulácie URO}}
+\end{flushleft}
+
+\fontsize{12pt}{14pt}\selectfont
+
+
+
+
+\normalsize
+
+\bigskip
+
+{\hypersetup{hidelinks}
+
+\tableofcontents
+
+}
+
+\bigskip
+
+\vspace{18pt}
+
+
+
+\noindent
+\lettrine[lines=3, nindent=0pt]{C}{ieľom} textu je opis prístupu k zostaveniu simulácie uzavretého regulačného obvodu (URO) so zreteľom na reálnu implementáciu riadiaceho systému. Výsledkom prístupu je simulácia, pri ktorej je presne dané, v ktorých časových je aplikovaný akčný zásah a v ktorých časových je získaná spätná väzba. 
+
+
+% \vspace{18pt}
+
+
+
+
+\section{Úvod}
+
+Majme URO, kde nech prenosová funkcia regulátora $G_R(s)$ a prenosová funkcia riadeného systému $G_S(s)$ sú
+\begin{align}
+    G_R(s) = r_0 \qquad \text{a} \qquad  G_S(s) = \frac{K}{Ts+1}
+\end{align}
+a teda ide o P-regulátor a riadený systém prvého rádu (SS1R). Diferenciálna rovnica riadeného systému, s výstupom $y(t)$ a vstupom $u(t)$, je
+\begin{subequations} \label{eq:difRRiadSys}
+\begin{align}
+    T \dot y(t) + y(t) &= + K u(t) \\
+    \dot y(t) &= -\frac{1}{T} y(t) + \frac{K}{T} u(t) \\
+    \dot y(t) &= - a y(t) + b u(t)
+\end{align}
+\end{subequations}
+
+Pre výpočet akčného zásahu $u(t)$ (výstup regulátora) je potrebné mať k dispozícii regulačnú odchýlku $e(t)$, teda
+\begin{align}
+    e(t) &= w(t) - y(t) \\
+    u(t) &= r_0\ e(t)
+\end{align}
+kde $w(t)$ je žiadaná hodnota. V tomto príklade vždy uvažujme, že $w(t) = 1$ (konštantný signál).
+
+\medskip
+
+\noindent
+Úlohou je zostaviť simuláciu URO.
+
+
+
+
+
+
+
+\section{O kroku $\mathcal{k}$}
+
+
+
+
+
+\subsection{Simulácia v jednom celku a s etablovaným ODE solverom}
+
+
+
+Pre načrtnutú úlohu je možné využiť typický ODE solver, pričom tu máme na mysli skôr softvérový nástroj pre numerickú simuláciu, než konkrétnu metódu numerického riešenia diferenciálnych rovníc.
+
+ODE solver ako funkcia v programe má typicky nasledujúce vstupy (argumenty) a~výstupy:
+\begin{verbatim}
+x = odesolver(fcnF, init, timeVect)
+\end{verbatim}
+kde \verb|x| je výsledné numerické riešenie. Prvým argumentom je funkcia s~názvom \verb|fcnF|, ktorá implementuje sústavu rovníc (riešený dynamický systém), \verb|init| označuje začiatočné podmienky a \verb|timeVect| označuje časové okamihy (vzorky), v ktorých hľadáme riešenie.
+
+
+\paragraph{Funkcia \texttt{fcnF}}
+
+Funkcia \verb|fcnF| principiálne vracia veľkosť zmeny stavu riešeného systému. Jedinou diferenciálnou rovnicou v tomto príklade je \eqref{eq:difRRiadSys}. Je prvého rádu, teda máme len jednu stavovú veličinu, formálne označme $x(t)$, pričom samozrejme $x(t) = y(t)$.  Funkcia \verb|fcnF| teda vracia hodnotu $\dot x(t)$. Tá je daná rovnicou $\dot x(t) = - a x(t) + b u(t)$, pričom parametre $a$ a $b$ sú dané. Pre určenie $u(t) = r_0 e(t)$ nech poznáme parameter $r_0$ a~regulačnú odchýlku určíme ako $e(t) = w(t) - x(t)$. Výstupom \verb|fcnF| je tak $\dot x$ a~vstupom je $x$ (aktuálna hodnota stavu). Prirodzeným argumentom \verb|fcnF| je aj čas $t$. Formálne zapíšme výpočty potrebné pre určenie $\dot x$ v~funkcii \verb|fcnF|, teda $\dot x = F(t, x)$:
+\begin{align} \label{eq:funkciaFv1}
+    F(t, x) & 
+    \begin{cases}
+        e = w - x \\
+        u = r_0 e \\
+        \dot x = - a x + b u
+    \end{cases}
+\end{align}
+
+
+V tomto bode sú k dispozícii všetky informácie pre zrealizovanie simulácie URO, pričom predpokladáme, že vieme stanoviť čas pre začiatok a koniec simulácie (prípadne konkrétne časové okamihy, v ktorých chceme poznať stav systému) a začiatočné podmienky. Napríklad vo výpočtovom prostredí MATLAB je možné využiť napríklad ODE solver \verb|ode45|. Výpis kódu \ref{lst:fcnFv1} prezentuje zostavenú funkciu pre tento prípad \verb|fcnF|.
+\lstinputlisting[   language=Matlab, 
+                    caption={Implementácia funkcie \texttt{fcnF} podľa \eqref{eq:funkciaFv1}},
+                    label=lst:fcnFv1,
+                    firstnumber=5,
+                    firstline=5, 
+                    lastline=19,
+                    ]{../ML/simNo1.m}
+
+\bigskip
+
+\noindent                     
+Pre formálnu úplnosť, výpočty v~\eqref{eq:funkciaFv1} je samozrejme možné zapísať ako funkciu                 
+\begin{align} \label{eq:funkciaFv2}
+    F(t, x) 
+    & = - a x + b \left( r_0 \left( w - x \right) \right) 
+     = - a x + b r_0 w - b r_0 x 
+     = - (a + b r_0) x + b r_0 w
+\end{align}
+Inými slovami, ide o obyčajnú diferenciálnu rovnicu, v podstate homogénnu, keďže $w(t)$ je v tomto prípade konštanta. Tu sa však zameriavame na to, aby bolo stále a čo najviac zrejmé, ktorá časť výpočtov a informácií sa týka riadeného systému a ktorá riadiaceho systému. To z rovnice \eqref{eq:funkciaFv2} nemusí byť priamo zrejmé. 
+
+\bigskip
+
+Zvoľme začiatočnú podmienku pre stav predmetného dynamického systému.
+\lstinputlisting[   language=Matlab, 
+                    % caption={\phantom{}},
+                    firstnumber=23,                    
+                    firstline=23, 
+                    lastline=23,
+                    ]{../ML/simNo1.m}
+
+\paragraph{Riešenie s časovými bodmi určenými ODE solverom}
+
+
+\noindent                    
+Zvoľme časový rozsah simulácie (umožňuje daný ODE solver). 
+\vspace{-12pt}
+\lstinputlisting[   language=Matlab, 
+                    caption={\phantom{}},
+                    firstnumber=24,                    
+                    firstline=24, 
+                    lastline=24,
+                    ]{../ML/simNo1.m}
+
+\noindent                    
+Zavolajme ODE solver.
+\vspace{-12pt}
+\lstinputlisting[   language=Matlab, 
+                    caption={\phantom{}},
+                    firstnumber=28,                    
+                    firstline=28, 
+                    lastline=28,
+                    ]{../ML/simNo1.m}
+
+\noindent                    
+Graficky znázornime výsledné premenné \lstinline{t} a \lstinline{x}.
+\vspace{-12pt}
+\lstinputlisting[   language=Matlab, 
+                    caption={\phantom{}},
+                    firstnumber=32,
+                    firstline=32, 
+                    lastline=35,
+                    ]{../ML/simNo1.m}
+
+\begin{center}
+
+    \vbox{%
+    \makebox[\textwidth][c]{%
+    \includegraphics{simNo1fig1}
+    }
+
+    \vspace{-8pt}
+
+	\figcaption{}
+    \label{simNo1fig1}
+    }
+
+    \vspace{-8pt}
+	
+\end{center}
+
+\noindent
+\emph{Poznámka:} Celý skript v jazyku MATLAB, ktorého výsledok je obr.~\ref{simNo1fig1}, je v súbore \verb|../ML/simNo1.m|. 
+
+
+
+
+\paragraph{Riešenie s časovými bodmi podľa používateľa}
+
+Z grafu na obr.~\ref{simNo1fig1} je zrejmé, že ODE solver pre stanovený časový rozsah simulácie stanovil konkrétne časové body, v ktorých bolo nájdené riešenie (hodnota stavu $x(t)$). 
+
+V tomto konkrétnom prípade dokumentácia ODE solvera \verb|ode45| uvádza, že ak má \lstinline{t_odespan} dva prvky (napr. \lstinline{[0, 5]}), potom solver vracia riešenie získané v~každom vnútornom integračnom kroku solvera. Ak by mal \lstinline{t_odespan} viac ako dva prvky, teda napr. \lstinline{[0:0.5:5]}, potom by solver vrátil riešenie vyhodnotené v týchto konkrétnych bodoch. Solver však nepostupuje krok za krokom presne po jednotlivých bodoch špecifikovaných v \lstinline{t_odespan}. Namiesto toho používa svoje vlastné vnútorné kroky na výpočet riešenia a následne toto riešenie vyhodnotí v požadovaných bodoch \lstinline{t_odespan}. Presnosť riešenia tak nie je ovplyvnená požadovaním konkrétnych časových bodov (solver aj tak pracuje s vlastnými vnútornými časovými bodmi). Pre
+\lstinputlisting[   language=Matlab, 
+                    % caption={\phantom{}},
+                    firstnumber=24,
+                    firstline=24, 
+                    lastline=24,
+                    ]{../ML/simNo2.m}
+je výsledok na obr.~\ref{simNo2fig1}. 
+
+\begin{figure}[!t]
+% \begin{center}
+
+    \vbox{%
+    \makebox[\textwidth][c]{%
+    \includegraphics{simNo2fig1}
+    }
+
+    \vspace{-8pt}
+
+	\figcaption{}
+    \label{simNo2fig1}
+    }
+
+    \vspace{-8pt}
+	
+% \end{center}
+\end{figure}
+
+\noindent
+\emph{Poznámka:} Celý skript v jazyku MATLAB, ktorého výsledok je obr.~\ref{simNo2fig1}, je v súbore \verb|../ML/simNo2.m|. 
+
+
+
+
+
+\subsubsection{Dopočítanie ostatných veličín}
+
+Stavová veličina $x(t)$ na obrázkoch~\ref{simNo1fig1} a~\ref{simNo2fig1} je samozrejme totožná s výstupom riadeného systému $y(t)$ v zmysle URO stanoveného v úvode. Ostatné veličiny URO, teda $e(t)$ a~$u(t)$ nie sú predmetom riešenia ODE solverom. Je ich však možné spätne dopočítať na základe riešenia $x(t)$. Pripomeňme, že poznáme $w(t)=1$. Konkrétne:
+\vspace{-12pt}
+\lstinputlisting[   language=Matlab, 
+                    caption={\phantom{}},
+                    firstnumber=42,
+                    firstline=42, 
+                    lastline=47,
+                    ]{../ML/simNo1.m}
+Pre riešenie na obr.~\ref{simNo1fig1} je potom priebeh veličín URO znázornený na obr.~\ref{simNo1figall}. 
+
+
+
+\begin{figure}[!b]
+
+    \vbox{%
+    % \makebox[\textwidth][c]{%
+    % \includegraphics{simNo1fig4}
+    % }
+    \makebox[\textwidth][c]{%
+    \includegraphics{simNo1fig2}
+    }
+    \makebox[\textwidth][c]{%
+    \includegraphics{simNo1fig3}
+    }
+
+    \vspace{-8pt}
+
+	\figcaption{}
+    \label{simNo1figall}
+    }
+
+    \vspace{-8pt}
+	
+\end{figure}
+
+
+\subsubsection{Rozbor: výhody a nevýhody}
+
+\begin{itemize}[leftmargin=0pt, labelsep=3mm, itemsep=0pt]
+    \item[\checkmark] Použite etablovaného softvérového ODE solvera -- okrem iného (spoľahlivosť, presnosť) to umožňuje simulovať zložité dynamické systémy (aj riadený aj riadiaci).
+    \item[$\times$] Z hľadiska riadiaceho systému simulácia nedostatočne reprezentuje potenciálnu reálnu implementáciu.
+    \item[$\times$] Nie je presne dané, v ktorých časových bodoch reálne prebehne, alebo má prebehnúť, výpočet akčného zásahu.
+    \item[$\times$] Časť kódu, ktorá v realizácii simulácie zodpovedá riadiacemu systému, nie je priamo prenositeľná do reálnej implementácie riadiaceho systému -- nie je \emph{presne} daný algoritmus, ktorý má byť vykonávaný.
+\end{itemize}
+
+
+
+
+
+
+
+
+\subsection{Simulácia s priamym osamostatnením výpočtov riadiaceho systému}
+
+V predchádzajúcom boli všetky informácie a výpočty zlúčené do jedného celku, jednej funkcie \verb|fcnF|, s ktorou ODE solver pracoval pričom nepotreboval žiadne iné informácie (len funkciu \verb|fcnF|). Ak chceme vyňať výpočty riadiaceho systému, je potrebné poznať princíp, ako ODE solver pracuje, ako používa funkciu \verb|fcnF|. Ak táto nebude priamo zahŕňať výpočty riadiaceho systému, informácia o akčnom zásahu zrejme musí byť jej argumentom.
+
+
+
+
+
+
+\subsubsection{Spätná (imlicitná) Eulerova metóda}
+
+Jednou z jednoduchých metód numerického riešenia diferenciálnych rovníc (numerickej integrácie, alebo simulácie dynamického systému) je Eulerova metóda. Pre zhrnutie, majme dynamický systém
+\begin{align}
+    \dot y(t) = F(t, y(t))
+\end{align}
+Spätná Eulerova metóda spočíva v zavedení aproximácie
+\begin{align} \label{eq:EulerovaAproximacia}
+    \dot y(t) \approx \frac{ y(t) - y(t - T_s)  }{T_s}
+\end{align}
+kde $T_s$ je vhodne krátky časový interval (časový krok integrácie). Hľadáme neznámu $y(t)$ a ak~\eqref{eq:EulerovaAproximacia}, potom
+\begin{subequations}
+\begin{align}
+    \frac{ y(t) - y(t - T_s)  }{T_s} &= F(t, y(t)) \\
+    y(t) - y(t - T_s) &=  F(t, y(t)) T_s \\
+    y(t) &= y(t - T_s) + F(t, y(t)) T_s  \label{eq:initRekurVztah}
+\end{align} 
+\end{subequations}
+Pre získanie $y(t)$ tak potrebujeme hodnotu $y$ z predchádzajúceho času $t - T_s$ a~ideálne informáciu, ktorú poskytne funkcia $F(t, y(t))$. 
+
+Diskusia: uvedená funkcia $F$ má však ako argument samotné $y(t)$. Opis riešenia takéhoto problému je značne nad rámec tohto textu. Podstatou však je, že uvedená implicitná Eulerova metóda je typicky výhodnejšia ako explicitná (z hľadiska numerickej stability), a teda preto je vhodné uvažovať ju pri zostavovaní simulácie URO. Tiež je možné konštatovať, že problém evaluácie $F(t, y(t))$ je obvykle možné riešiť metódou prostej iterácie (fixed-point iteration).
+
+Na základe takejto diskusie je potom možné rovnicu \eqref{eq:initRekurVztah} prepísať do tvaru
+\begin{align}
+    y(t) &= y(t - T_s) + F(t, y(t - T_s)) T_s  \label{eq:RekurVztah}
+\end{align}
+Ide potom o rekurzívny vzťah. Je ho možné využiť na postupné, iteratívne získavanie hodnôt $y(t)$ v časových bodoch, napr. $t = 0, T_s, 2 T_s, 3 T_s, \dots$
+
+
+
+
+\subsubsection{Iteračný krok ${k}$}
+
+\paragraph{Funkcia $F({k})$}
+
+Zaveďme krok iterácie ${k}$, potom \eqref{eq:RekurVztah} môžme písať ako
+\begin{align} \label{eq:initRekurVztahKrok}
+    y({k}) = y({k}-1) + F({k}) T_s
+\end{align}
+pričom $F({k})$ nech vo všeobecnosti symbolizuje informáciu, ktorú poskytuje funkcia $F$ relevantná pre iteračný krok ${k}$. 
+
+Napríklad, ak by diferenciálna rovnica bola
+\begin{align}
+    \dot y(t) = - a y(t) 
+\end{align}
+teda išlo by o homogénnu rovnicu, tak funkcia $F$ je $F(t, y(t)) = - a y(t)$. Pre iteračný krok ${k}$ je $F({k})$ konkrétne
+\begin{align}
+    F({k}) = - a y({k}-1)
+\end{align}
+V prípade nehomogénnej rovnice, teda napr.
+\begin{align}
+    \dot y(t) = - a y(t) + b u(t)
+\end{align}
+je $F(t, y(t), u(t)) = - a y(t) + b u(t)$. Funkciu $F$ tak môžme chápať ako funkciu s dvomi argumentmi. Obdobne v tomto prípade
+\begin{align}
+    F({k}) = - a y({k}-1) + b u({k}-1)
+\end{align}
+Pre úplnosť uveďme
+\begin{align} \label{eq:initRekurVztahDetail}
+    y({k}) = y({k}-1) + \Big( - a y({k}-1) + b u({k}-1) \Big) T_s
+\end{align}
+
+
+
+
+
+\paragraph{Akčný zásah $u({k})$}
+
+Z predchádzajúceho je zrejmé, že pre získanie hodnoty $y({k})$ potrebujeme mať k~dispozícii hodnotu akčného zásahu z predchádzajúceho kroku $u({k}-1)$. 
+
+Otázkou by mohlo byť aké informácie sú k dispozícii pre výpočet akčného zásahu $u({k})$. Vo všeobecnosti ide o dva signály, žiadanú hodnotu $w(t)$ a spätnú väzbu $y(t)$. Žiadanú hodnotu máme vo všeobecnosti k dispozícii v akejkoľvek forme, teda máme k dispozícii aj $w({k})$. Vzhľadom na uvedené je zrejmé, že máme k dispozícii aj $y({k})$. Takpovediac matematicky teda môžeme uvažovať, že $u({k})$ je funkciou $w({k})$ a~$y({k})$. Pre konkrétny prípad v úvode teda matematicky môžeme písať
+\begin{subequations} \label{eq:AkcnyZasahTeoria}
+\begin{align}
+    e({k}) &= w({k}) - y({k}) \\
+    u({k}) &= r_0\  e({k}) 
+\end{align}
+\end{subequations}
+
+
+
+
+
+
+
+
+
+
+
+\subsubsection{Krok $\mathcal{k}$: krok vzorkovania}
+\label{sec:krokVzorkovania}
+
+Pod vzorkovaním sa tu myslí klasické vzorkovanie signálov v diskrétnych časových bodoch. Ideálne, v jednom časovom okamihu, v kroku vzorkovania $\mathcal{k}$, existujú vzorky signálov $y(\mathcal{k})$, $u(\mathcal{k})$ a~podobne.
+
+
+
+
+\paragraph{Algoritmus kroku $\mathcal{k}$}
+
+Z hľadiska implementácie riadiaceho systému je preto možné uvažovať nasledujúcu postupnosť udalostí v rámci jedného kroku vzorkovania $\mathcal{k}$:
+\begin{enumerate}[leftmargin=0pt, labelsep=3mm, itemsep=0pt]
+    \item[\textsf{blok 1}] Poslať (zapísať) hodnotu $u(\mathcal{k})$
+    \item[\textsf{blok 2}] Prijať (prečítať) hodnotu $y(\mathcal{k})$
+    \item[\textsf{blok 3}] Vykonať výpočty pre získanie hodnoty akčného zásahu.
+\end{enumerate}
+Ideálne, bloky 1 a 2 prebehnú v~čase čo najbližšie k~sebe. Zvyšok času periódy vzorkovania je k dispozícii pre výpočty v rámci riadiaceho systému.
+
+
+
+Funkčne by sme mohli zmeniť poradie blokov na \textsf{blok 2} a potom \textsf{blok 1} ak by stále platila východisková požiadavka, že zápis $u$ a čítanie $y$ nastanú časovo čo najbližšie k~sebe. 
+
+Ak by dôvodom pre najprv čítanie $y$ a následne zápis $u$ bolo, že prečítané $y(\mathcal{k})$ sa použije pre výpočet $u(\mathcal{k})$, tak časová medzera medzi $y(\mathcal{k})$ a $u(\mathcal{k})$ by bola daná aj časom výpočtu a ten vo všeobecnosti nie je zanedbateľný, nie je vždy rovnaký a často zaberá podstatnú časť periódy vzorkovania. Východisko, že vzorky $y(\mathcal{k})$ a $u(\mathcal{k})$ sú k~dispozícii prakticky v~tom istom okamihu, by tak nebolo splnené. 
+
+
+
+
+
+
+\paragraph{Simulácia riadeného systému}
+
+Uvedený algoritmus je v súlade s rovnicou \eqref{eq:initRekurVztahDetail}, ktorá realizuje simuláciu riadeného systému. Lepšie názorné je to ak rovnicu \eqref{eq:initRekurVztahDetail} posunieme o jeden krok dopredu. V~kontexte kroku vzorkovania $\mathcal{k}$ teda
+\begin{align} \label{eq:initRekurVztahDetail2}
+    y(\mathcal{k}+1) = y(\mathcal{k}) + \Big( - a y(\mathcal{k}) + b u(\mathcal{k}) \Big) T_s
+\end{align}
+čo je v súlade s tým, že pre vypočítanie budúcej hodnoty výstupu simulovaného riadeného systému $y(\mathcal{k}+1)$ potrebujeme mať k dispozícii v danom kroku $\mathcal{k}$ aktuálne vzorky signálov $y(\mathcal{k})$ a~$u(\mathcal{k})$ (bloky 1 a 2). 
+
+Formálne môžme definovať funkciu $F(\mathcal{k}+1)$ v tvare
+\begin{align} \label{eq:initRekurVztahDetail3}
+    F(\mathcal{k}+1) = - a y(\mathcal{k}) + b u(\mathcal{k})
+\end{align}
+
+
+
+
+
+\paragraph{Akčný zásah $u(\mathcal{k})$}
+
+Hodnotu akčného zásahu $u(\mathcal{k})$ v podstate musíme mať pripravenú už v predchádzajúcom kroku $\mathcal{k}-1$ aby sme ju okamžite mohli použiť v~kroku $\mathcal{k}$. V kroku $\mathcal{k}$ potom teda potrebujeme vypočítať hodnotu akčného zásahu $u(\mathcal{k}+1)$. K dispozícii máme $y(\mathcal{k})$ a~samozrejme tiež $w(\mathcal{k})$. V tomto prípade teda nie je iná možnosť len
+\begin{subequations} \label{eq:AkcnyZasahImplementacia}
+\begin{align}
+    e(\mathcal{k}) &= w(\mathcal{k}) - y(\mathcal{k}) \\
+    u(\mathcal{k}+1) &= r_0\  e(\mathcal{k}) 
+\end{align}
+\end{subequations}
+
+V kontraste s teoretickým výpočtom akčného zásahu \eqref{eq:AkcnyZasahTeoria} je zrejmé, že ak je východiskom návrhu výpočtu akčného zásahu požiadavka na kvázi ideálne vzorkovanie signálov (v princípe $y(t)$ a $u(t)$), tak v danom kroku aktuálna hodnota akčného zásahu závisí od predchádzajúcich hodnôt signálov, formálne
+\begin{subequations} \label{eq:AkcnyZasahImplementacia2}
+\begin{align}
+    e(\mathcal{k}-1) &= w(\mathcal{k}-1) - y(\mathcal{k}-1) \\
+    u(\mathcal{k}) &= r_0\  e(\mathcal{k}-1) 
+\end{align}
+\end{subequations}
+Simulácia výpočtu akčného zásahu podľa \eqref{eq:AkcnyZasahImplementacia} sa tak lepšie približuje reálne uskutočniteľnej implementácii riadiaceho systému.
+
+
+
+
+
+\subsubsection{Štartovací krok $\mathcal{k}=0$}
+
+Takpovediac nultý krok je vzhľadom na uvedený algoritmus kroku $\mathcal{k}$ špecifický. 
+
+\begin{itemize}[leftmargin=0pt, labelsep=3mm, itemsep=0pt]
+    \item Nie je k dispozícii predchádzajúca hodnota akčného zásahu, nie je možné zapísať hodnotu $u(\mathcal{k}=0)$ (blok 1 algoritmu). 
+    \item Hodnotu spätnej väzby $y(\mathcal{k})$ je možné získať (blok 2 algoritmu), avšak jej relevancia môže byť otázna -- nevieme aká hodnota vstupu riadeného systému viedla k získanej hodnote jeho výstupu. Alternatívou je predpokladanie napríklad nulovej hodnoty $y(\mathcal{k}=0)=0$.
+    \item Je možné a nutné zrealizovať výpočet (stanovenie) akčného zásahu pre ďalší krok $u(\mathcal{k}+1)$ (blok 3 algoritmu).
+\end{itemize}
+
+
+
+
+
+
+\subsubsection{Zostavenie simulácie}
+
+Simuláciu, v ktorej budú oddelené výpočty riadiaceho systému od simulácie riadeného systému, zostavme na základe Eulerovej metódy, teda rovnica \eqref{eq:initRekurVztahDetail2} realizuje simuláciu riadeného systému, a na základe navrhnutého kroku vzorkovania $\mathcal{k}$, teda sekcia~\ref{sec:krokVzorkovania}, ktorý vedie na výpočet akčného zásahu podľa \eqref{eq:AkcnyZasahImplementacia}.
+
+\bigskip
+
+
+
+\noindent
+\emph{Poznámka:} Celý skript implementujúci predmetnú simuláciu v jazyku MATLAB je v~súbore \verb|ML/simNo3.m|. 
+
+\bigskip
+
+
+\noindent
+Nech dĺžka simulácie je daná hodnotou \lstinline{T_stop} a časový krok vzorkovania nech má dĺžku \lstinline{T_s}. 
+\vspace{-12pt}
+\lstinputlisting[   language=Matlab, 
+                    caption={\phantom{}},
+                    firstnumber=22,                    
+                    firstline=22, 
+                    lastline=23,
+                    ]{../ML/simNo3.m}
+Kroky vzorkovania sa budú vykonávať v cykle
+\vspace{-12pt}
+{\catcode`\-=12
+\lstinputlisting[   language=Matlab, 
+                    caption={\phantom{}},
+                    firstnumber=56,                    
+                    linerange={56-61, 79-80},
+                    consecutivenumbers=false,
+                    ]{../ML/simNo3.m}
+}
+\noindent
+Pred tým je však potrebné zrealizovať štartovací krok $\mathcal{k}=0$.
+\vspace{-12pt}
+{\catcode`\-=12
+\lstinputlisting[   language=Matlab, 
+                    caption={\phantom{}},
+                    firstnumber=37,                    
+                    linerange={37-45, 50-52},
+                    consecutivenumbers=false,
+                    ]{../ML/simNo3.m}
+}
+\noindent
+kde \lstinline{sig_y_k} je premenná predstavujúca hodnotu signálu $y(\mathcal{k})$, \lstinline{sig_u} je premenná predstavujúca hodnotu signálu $u(\mathcal{k}+1)$, teda hodnotu $u$ pre ďalší krok vzorkovania. Funkcia \lstinline{control_law()} realizuje tento výpočet, pričom má k dispozícii aj konštantu reprezentujúcu žiadanú hodnotu $w(\mathcal{k})$ 
+\lstinputlisting[   language=Matlab, 
+                    % caption={\phantom{}},
+                    firstnumber=26,                    
+                    firstline=26, 
+                    lastline=26,
+                    ]{../ML/simNo3.m}
+Funkcia \lstinline{control_law()} je nasledovná
+\vspace{-12pt}
+\lstinputlisting[   language=Matlab, 
+                    caption={\phantom{}},
+                    firstnumber=13,                    
+                    firstline=13, 
+                    lastline=17,
+                    ]{../ML/simNo3.m}
+V štartovacom kroku nemá zmysel vykonávať výpočet výstupu simulovaného riadeného systému $y(\mathcal{k}+1)$ pretože nemáme k dispozícii hodnotu akčného zásahu z~predchádzajúceho kroku (ktorý neexistuje). Pre realizáciu simulácie v ďalších krokoch pripravme funkciu $F(\mathcal{k}+1)$ podľa \eqref{eq:initRekurVztahDetail3}. 
+\vspace{-12pt}
+\lstinputlisting[   language=Matlab, 
+                    caption={\phantom{}},
+                    firstnumber=7,                    
+                    firstline=7, 
+                    lastline=11,
+                    ]{../ML/simNo3.m}
+
+
+
+\paragraph{Jednotlivé bloky cyklu: zápis $u$ a čítanie $y$}
+
+Do cyklu vykonávania krokov ako prvé doplňme bloky formálne predstavujúce zápis a~čítanie hodnôt signálov $u(\mathcal{k})$ a~$y(\mathcal{k})$. 
+\vspace{-12pt}
+{\catcode`\-=12
+\lstinputlisting[   language=Matlab, 
+                    caption={\phantom{}},
+                    firstnumber=56,                    
+                    linerange={56-59, 61-68, 79-80},
+                    consecutivenumbers=false,
+                    ]{../ML/simNo3.m}
+}
+\noindent
+kde premenná \lstinline{sig_y_sim} predstavuje takpovediac výstup ODE solvera z predchádzajúceho kroku a v aktuálnom kroku je ju potrebné aktualizovať v zmysle \eqref{eq:initRekurVztahDetail2}. V nultom kroku bola táto premenná inicializovaná na hodnotu 
+\lstinputlisting[   language=Matlab, 
+                    % caption={\phantom{}},
+                    firstnumber=46,                    
+                    firstline=46, 
+                    lastline=46,
+                    ]{../ML/simNo3.m}
+
+\paragraph{Blok ODE solvera simulujúceho riadený systém}                    
+
+V tomto bode sú v rámci vykonávania jedného cyklu k dispozícii hodnoty $y(\mathcal{k})$ a~$u(\mathcal{k})$ a je teda možné realizovať výpočet v zmysle ODE solvera, teda podľa \eqref{eq:initRekurVztahDetail2}.
+\vspace{-12pt}
+{\catcode`\-=12
+\lstinputlisting[   language=Matlab, 
+                    caption={\phantom{}},
+                    firstnumber=56,                    
+                    linerange={56-59, 61-63, 65-65, 67-67, 69-71, 79-80},
+                    consecutivenumbers=false,
+                    ]{../ML/simNo3.m}
+}
+\noindent
+Blok ODE solvera by mohol byť v rámci cyklu umiestnený aj inde, samozrejme vždy až po získaní aktuálnych $u(\mathcal{k})$ a $y(\mathcal{k})$. Keďže sa však týka riadeného systému, je účelné ho umiestniť v rámci väčšieho bloku s ostatnými úkonmi, ktoré sa týkajú riadeného systému.
+
+\paragraph{Blok výpočtu akčného zásahu} 
+
+Cyklus kompletizuje blok výpočtu akčného zásahu, pričom je samozrejme možné použiť funkciu \lstinline{control_law()} definovanú vyššie.
+\vspace{-12pt}
+{\catcode`\-=12
+\lstinputlisting[   language=Matlab, 
+                    caption={\phantom{}},
+                    firstnumber=56,                    
+                    linerange={56-59, 61-63, 65-65, 67-67, 70-70, 77-78, 79-80},
+                    consecutivenumbers=false,
+                    ]{../ML/simNo3.m}
+}
+\noindent
+
+
+\paragraph{Logovanie hodnôt signálov} 
+
+Dosiaľ prezentované súčasti skriptu síce tvoria funkčný celok, avšak skript neobsahuje žiadne logovanie hodnôt jednotlivých signálov. Princíp logovania nech úplne zohľadňuje východiskový predpoklad, že v danom kroku v prvom rade zaznamenávame hodnoty signálov $y(\mathcal{k})$ a~$u(\mathcal{k})$. Rozumné je zaznamenávať aj čas (prípadne aj iné signály podľa potreby). 
+
+Zostavme pole \lstinline{logger_data} s počtom stĺpcov podľa počtu veličín, ktoré chceme zaznamenávať a s počtom riadkov podľa počtu krokov vzorkovania. Inicializujme ho hodnotami \lstinline{NaN}.
+\vspace{-12pt}
+\lstinputlisting[   language=Matlab, 
+                    caption={\phantom{}},
+                    firstnumber=28,                    
+                    firstline=28, 
+                    lastline=32,
+                    ]{../ML/simNo3.m}
+V nultom kroku je potom zápis hodnôt signálov nasledovný (nie je k dispozícii hodnota akčného zásahu)
+\vspace{-12pt}
+\lstinputlisting[   language=Matlab, 
+                    caption={\phantom{}},
+                    firstnumber=47,                    
+                    firstline=47, 
+                    lastline=49,
+                    ]{../ML/simNo3.m}
+V hlavnom cykle potom
+\vspace{-12pt}
+\lstinputlisting[   language=Matlab, 
+                    caption={\phantom{}},
+                    firstnumber=73,                    
+                    firstline=73, 
+                    lastline=75,
+                    ]{../ML/simNo3.m}
+
+
+
+
+
+
+
+
+
+
+\subsubsection{Výsledok simulácie}
+
+Výsledok zostavenej simulácie je graficky prezentovaný na obr.~\ref{simNo3fig3}. Znázornené sú hodnoty signálov $y(\mathcal{k})$ a~$u(\mathcal{k})$ v~jednotlivých krokoch vzorkovania $\mathcal{k}$. 
+\begin{center}
+
+    \vbox{%
+    \makebox[\textwidth][c]{%
+    \includegraphics{simNo3fig3}
+    }
+
+    \vspace{-8pt}
+
+	\figcaption{}
+    \label{simNo3fig3}
+    }
+
+    \vspace{-8pt}
+	
+\end{center}
+V časovej oblasti sú tie isté výsledky prezentované na obr.~\ref{simNo3fig2}. 
+\begin{center}
+
+    \vbox{%
+    \makebox[\textwidth][c]{%
+    \includegraphics{simNo3fig2}
+    }
+
+    \vspace{-8pt}
+
+	\figcaption{}
+    \label{simNo3fig2}
+    }
+
+    \vspace{-8pt}
+	
+\end{center}
+
+
+
+
+
+\noindent
+Výsledok pre dlhší čas simulácie  \lstinline{T_stop} a kratší časový krok vzorkovania \lstinline{T_s} je prezentovaný na obr.~\ref{simNo3xfig2}.
+% \vspace{-12pt}
+\lstinputlisting[   language=Matlab, 
+                    % caption={\phantom{}},
+                    firstnumber=22,                    
+                    firstline=22, 
+                    lastline=23,
+                    ]{../ML/simNo3x.m}
+\begin{center}
+
+    \vbox{%
+    \makebox[\textwidth][c]{%
+    \includegraphics{simNo3xfig2}
+    }
+
+    \vspace{-8pt}
+
+	\figcaption{}
+    \label{simNo3xfig2}
+    }
+
+    \vspace{-8pt}
+	
+\end{center}
+
+
+
+
+
+
+
+\subsubsection{Schéma simulácie}
+
+Na obr.~\ref{simSch_v01} je prezentovaná schéma (pseudokód) simulácie, ktorá zodpovedá skriptu \verb|ML/simNo3.m|. Blokovou schémou je tento proces znázornený na obr.~\ref{simSch_v02}.
+
+\begin{figure}[!t]
+% \begin{center}
+
+    \vspace{-5mm}
+
+    \vbox{%
+    \makebox[\textwidth][c]{%
+    \includegraphics{simSch_v01}
+    }
+
+    \vspace{-5mm}
+
+	\figcaption{}
+    \label{simSch_v01}
+    }
+
+    % \vspace{-5mm}
+	
+% \end{center}
+\end{figure}
+
+
+\begin{figure}[!t]
+% \begin{center}
+
+    \vspace{-2mm}
+
+    \vbox{%
+    \makebox[\textwidth][l]{%
+    \includegraphics{simSch_v02}
+    }
+
+    \vspace{-3mm}
+
+	\figcaption{}
+    \label{simSch_v02}
+    }
+
+    \vspace{-5mm}
+	
+% \end{center}
+\end{figure}
+
+
+
+\subsubsection{Výpis skriptu \texttt{ML/simNo3.m}}
+
+\lstinputlisting[   language=Matlab, 
+                    % caption={\phantom{}},
+                    firstnumber=7,                    
+                    firstline=7, 
+                    lastline=80,
+                    ]{../ML/simNo3.m}
+\vspace{12pt}
+
+
+
+
+
+
+\section[Osamostatnený výpočet akčného zásahu a~ľubovoľný ODE solver]{Osamostatnený výpočet akčného zásahu\\a~ľubovoľný ODE solver}
+
+
+{C}{ieľom} 
+tejto časti je rozšírenie prístupu k zostaveniu simulácie uzavretého regulačného obvodu (URO) prezentovaného v~predchádzajúcom. Základný prístup vedie na využitie ODE solvera v zmysle implicitnej (spätnej) Eulerovej metódy. Tu je prístup upravený pre možnosť využiť v podstate akýkoľvek ODE solver.
+
+\subsection{Simulovaný výstup RS v danom kroku $\mathcal{k}$}
+
+V predchádzajúcom prístupe pre zostavenie simulácie URO je definované miesto pre vykonanie simulácie, čo v danom prípade znamená získanie a uschovanie výstupu riadeného systému (RS), ktorý všeobecne označme $y(\mathcal{k}+1)$. Táto hodnota je následne v ďalšom kroku použitá pri nadobúdaní (čítaní) výstupu RS (jeho vzorky v danom kroku). Situáciu ilustruje pseudokód vykonania jedného kroku $\mathcal{k}$ prezentovaný na obrázku \ref{simSch_v01c}. 
+
+
+
+
+Pri priamom využití implicitnej (spätnej) Eulerovej metódy je výstup RS $y(\mathcal{k}+1)$ daný jedným integračným krokom, formálne
+\begin{align} \label{eq:EsolverRekurVztah}
+    y(\mathcal{k}) =& y(\mathcal{k}-1) + F(\mathcal{k}) T_s
+\end{align}
+alebo
+\begin{align} \label{eq:EsolverRekurVztah2}
+    y(\mathcal{k}+1) =& y(\mathcal{k}) + F(\mathcal{k}+1) T_s
+\end{align}
+pričom
+\begin{align} \label{eq:EsolverRekurVztahFcn}
+    F(\mathcal{k}+1) = - a y(\mathcal{k}) + b u(\mathcal{k})
+\end{align}
+
+Nech je ale požiadavkou využiť pre získanie principiálneho výstupu $y(\mathcal{k}+1)$ akýkoľvek ODE solver.
+
+
+
+
+\begin{figure}[!t]
+
+    % \vspace{-2mm}
+
+    \vbox{%
+    \makebox[\textwidth][c]{%
+    \includegraphics{simSch_v01c}
+    }
+
+    % \vspace{-3mm}
+
+	\figcaption{Pseudokód vykonania jedného kroku $\mathcal{k}$. Miesto pre vykonanie simulácie je vyznačené červenou farbou.}
+    \label{simSch_v01c}
+    }
+
+    % \vspace{-5mm}
+	
+\end{figure}
+
+\subsubsection{Formulácia problému pre všeobecný ODE solver}
+
+
+\begin{figure}[!t]
+
+    % \vspace{-2mm}
+
+    \vbox{%
+    \makebox[\textwidth][c]{%
+    \includegraphics{simSch_v03}
+    }
+
+    \vspace{-4mm}
+
+	\figcaption{Pseudokód vykonania kroku $\mathcal{k}$ pri využití všeobecného ODE solvera samostatne volaného v každom kroku $\mathcal{k}$.}
+    \label{simSch_v03}
+    }
+
+    \vspace{-3mm}
+	
+\end{figure}
+
+
+
+
+
+
+
+ODE solver ako funkcia v programe má typicky nasledujúce vstupy (argumenty) a~výstupy:
+\begin{verbatim}
+x = odesolver(fcnF, init, timeVect)
+\end{verbatim}
+kde \verb|x| je výsledné numerické riešenie. Funkcia \verb|fcnF| principiálne vracia veľkosť zmeny stavu riešeného dynamického systému, implementuje sústavu rovníc (riešený dynamický systém), \verb|init| označuje začiatočné podmienky a \verb|timeVect| označuje časové body, v~ktorých hľadáme riešenie.
+
+\paragraph{Časový interval}
+
+Časový interval, pre ktorý v našom prípade hľadáme riešenie, je daný periódou vzorkovania/výpočtov riadiaceho systému. Túto periódu označme $T_s$.
+
+Začiatkom tohto intervalu je čas, v ktorom takpovediac nastáva (začína) krok $\mathcal{k}$, označme $t(\mathcal{k})$. Keďže tu ide principiálne o výpočet $y(\mathcal{k}+1)$, tak koncom intervalu je čas $t(\mathcal{k}) + T_s$. Formálne, pomocou ODE solvera hľadáme riešenie istého dyn. systému v časovom intervale
+\begin{align}
+    t \in [t(\mathcal{k}),\quad t(\mathcal{k}) + T_s]
+\end{align}
+Ako konkrétne sa táto skutočnosť implementuje do principiálnej premennej \verb|timeVect|, je záležitosťou konkrétneho ODE solvera.
+
+
+\paragraph{Začiatočná podmienka}
+
+Začiatočná podmienka je daná hodnotou stavu systému na začiatku kroku $\mathcal{k}$, teda $y(\mathcal{k})$. Táto hodnota je využitá ako začiatočná podmienka pre výpočet riešenia ODE solvera v časovom intervale $[t(\mathcal{k}),\ t(\mathcal{k}) + T_s]$.
+
+\paragraph{Funkcia $F$}
+Pri základnom použití všeobecného ODE solvera sa uvažuje, že funkcia $F$, reprezentujúca dynamický systém, má dva principiálne argumenty, čas a stav systému, teda $F(t, x)$. V tu uvažovanom prístupe je však potrebné explicitne osamostatniť hodnotu akčného zásahu, teda signálu $u(t)$. Počas jednej periódy vzorkovania/výpočtov, teda počas kroku $\mathcal{k}$, je hodnota akčného zásahu konštantná. Navyše, na začiatku kroku $\mathcal{k}$ je hodnota $u(\mathcal{k})$ známa/dostupná (rovnako ako $y(\mathcal{k})$). Preto formálne môžeme funkciu $F$ uvažovať ako funkciu viacerých argumentov, teda $F(t, x, u)$, kde tretí argument je hodnota akčného zásahu v danom kroku $\mathcal{k}$. Typicky je možné pri všeobecnom ODE solveri, ktorý vyžaduje, aby funkcia $F$ mala uvedené dva argumenty $F(t, x)$, posunúť extra argumenty do funkcie $F$, a teda v našom prípade umožniť, aby funkcia $F$ mala tvar $F(t, x, u)$.
+
+
+
+
+
+
+
+
+\subsection{Zostavenie simulácie}
+
+Na základe predchádzajúceho rozboru zostavme skript realizujúci danú simuláciu URO v prostredí MATLAB. Využime ODE solver \verb|ode45|.
+
+\medskip
+
+\noindent
+\emph{Poznámka:} celý skript implementujúci predmetnú simuláciu v jazyku MATLAB je v~súbore \verb|ML/simNo4.m|. 
+
+\medskip
+
+\noindent
+Nech dĺžka simulácie je daná hodnotou \lstinline{T_stop} a časový krok vzorkovania nech má dĺžku \lstinline{T_s}. 
+\vspace{-12pt}
+\lstinputlisting[   language=Matlab, 
+                    caption={\phantom{}},
+                    firstnumber=22,                    
+                    firstline=22, 
+                    lastline=23,
+                    ]{../ML/simNo4.m}
+Pred spustením hlavného cyklu, teda vykonávania jednotlivých krokov $\mathcal{k}$, je potrebné vykonať krok $\mathcal{k} = 0$. V tomto sa však nevykonáva simulácia riadeného systému (volanie ODE solvera), pretože nie sú k dispozícii (neexistujú) žiadne predchádzajúce hodnoty (vstupy a výstupy RS) potrebné pre simuláciu. V kroku $\mathcal{k} = 0$ vykonajme
+\vspace{-12pt}
+{\catcode`\-=12
+\lstinputlisting[   language=Matlab, 
+                    caption={\phantom{}},
+                    firstnumber=38,                    
+                    linerange={38-47, 52-54},
+                    consecutivenumbers=false,
+                    ]{../ML/simNo4.m}
+}
+\noindent
+kde \lstinline{sig_y_k} je stanovená hodnota $y(\mathcal{k})$ a \lstinline{sig_y_sim} je v~princípe stanovená začiatočná podmienka pre ODE solver v ďalšom kroku $\mathcal{k}$. 
+
+Procedúra (funkcia) pre výpočet akčného zásahu (do ďalšieho kroku $\mathcal{k}$, teda $u(\mathcal{k})$, premenná \lstinline{sig_u}) je
+\vspace{-12pt}
+\lstinputlisting[   language=Matlab, 
+                    caption={\phantom{}},
+                    firstnumber=13,                    
+                    firstline=13, 
+                    lastline=17,
+                    ]{../ML/simNo4.m}
+Kroky $\mathcal{k}$ sa budú vykonávať v cykle, pričom v každom kroku je potrebné určiť aj časový interval, pre ktorý sa bude požadovať riešenie ODE solverom.
+\vspace{-12pt}
+{\catcode`\-=12
+\lstinputlisting[   language=Matlab, 
+                    caption={\phantom{}},
+                    firstnumber=58,                    
+                    linerange={58-63, 88-89},
+                    consecutivenumbers=false,
+                    ]{../ML/simNo4.m}
+}
+\noindent
+Interval pre ODE solver je definovaný v premennej \lstinline{time_simspan}. Následne pridajme blok realizujúci úkony týkajúce sa riadeného systému v zmysle pseudokódu na obrázku~\ref{simSch_v03}. 
+\vspace{-12pt}
+{\catcode`\-=12
+\lstinputlisting[   language=Matlab, 
+                    caption={\phantom{}},
+                    firstnumber=58,                    
+                    linerange={58-61, 65-75, 88-89},
+                    consecutivenumbers=false,
+                    ]{../ML/simNo4.m}
+}
+\noindent
+Cyklus kompletizuje blok akčného zásahu.
+\vspace{-12pt}
+{\catcode`\-=12
+\lstinputlisting[   language=Matlab, 
+                    caption={\phantom{}},
+                    firstnumber=58,                    
+                    linerange={58-61, 65-65, 86-87,  88-89},
+                    consecutivenumbers=false,
+                    ]{../ML/simNo4.m}
+}
+
+\paragraph{Výpis celého skriptu}
+
+Nasledovný ucelený výpis kódu~\ref{lst:simNo4} zahŕňa aj blok logovania dát a ostatné potrebné premenné.
+% \vspace{-12pt}
+{\catcode`\-=12
+\lstinputlisting[   language=Matlab, 
+                    caption={Ucelená časť skriptu realizujúca simuláciu URO s využitím všeobecného ODE solvera v zmysle pseudokódu na obrázku~\ref{simSch_v03}.},
+                    label={lst:simNo4},
+                    firstnumber=21,                    
+                    linerange={21-32, 35-89},
+                    consecutivenumbers=false,
+                    ]{../ML/simNo4.m}
+}
+
+
+
+
+\subsubsection{Výsledok simulácie}
+
+Výsledok zostavenej simulácie je graficky prezentovaný na obr.~\ref{simNo4fig4}. 
+
+Simulované vzorky signálov $u(\mathcal{k})$ a $y(\mathcal{k})$ sú zobrazené ako body v čase. Dáta označené ako \textsf{y(t) (sim)} sú všetky hodnoty, ktoré vrátil ODE solver ako riešenie v~každom kroku $\mathcal{k}$. Tieto hodnoty sú taktiež nakreslené ako body v čase avšak pre ich značne väčší počet prakticky tvoria spojitú čiaru. Je tak možné konštatovať, že ODE solver zabezpečuje adekvátnu aproximáciu spojitého signálu $y(t)$, ktorého vzorky sú v~každej perióde vzorkovania dostupné pre simulovaný riadiaci systém.
+
+\begin{center}
+
+    \vbox{%
+    \makebox[\textwidth][c]{%
+    \includegraphics{simNo4fig4}
+    }
+
+    \vspace{-8pt}
+
+	\figcaption{}
+    \label{simNo4fig4}
+    }
+
+    \vspace{-8pt}
+	
+\end{center}
+
+
+
+
+
+\section{Algoritmus riadenia s~numerickou integráciou}
+
+{C}{ieľom} 
+časti je rozšírenie prístupu k zostaveniu simulácie uzavretého regulačného obvodu (URO) prezentovaného v~dokumente v zmysle uvažovania numerickej integrácie v riadiacom systéme, teda napríklad pri použití PI regulátora.
+
+\subsection{PI regulátor}
+
+Pripomeňme, že v nadväznosti na uzavretý regulačný obvod (URO) použitý ako príklad v predchádzajúcom, je riadený systém (RS) daný diferenciálnou rovnicou v~tvare
+\begin{align} \label{eq:difRRiadSys}
+    \dot y(t) &= - a y(t) + b u(t)
+\end{align}
+kde $y(t)$ je výstup RS, $u(t)$ je vstup RS, $a$ a $b$ sú parametre.
+
+Riadiaci systém v tejto časti nech je daný konceptom PI-regulátora. Pre výpočet akčného zásahu $u(t)$ (výstup regulátora) je teda potrebné mať k dispozícii regulačnú odchýlku $e(t)$
+\begin{align}
+    e(t) &= w(t) - y(t) 
+\end{align}
+a integrál regulačnej odchýlky $e_i(t)$
+\begin{align}
+    e_i(t) &= \int e(t) \text{d} t
+\end{align}
+
+Následne, akčný zásah $u(t)$ je súčtom proporcionálnej a integračnej zložky regulátora
+\begin{align}
+    u(t) &= u_p(t) + u_i(t) 
+\end{align}
+kde proporcionálna zložka $u_p(t)$ je 
+\begin{align}
+    u_p(t) &= r_0\, e(t)
+\end{align}
+a integračná zložka $u_i(t)$ je
+\begin{align}
+    u_i(t) &= r_1\, e_i(t)
+\end{align}
+
+
+
+
+\subsection{Akčný zásah $u(\mathcal{k})$}
+
+V zmysle predchádzajúcich častí, teda skutočnosti, že hodnotu akčného zásahu $u(\mathcal{k})$ v~podstate musíme mať pripravenú už v~predchádzajúcom kroku $\mathcal{k}-1$, sa konštatovalo, že výhodné je formulovať problém pre $u(\mathcal{k}+1)$. V kroku $\mathcal{k}$ pre výpočet $u(\mathcal{k}+1)$ k~dispozícii máme samozrejme $w(\mathcal{k})$, $y(\mathcal{k})$ a tým pádom
+\begin{align}
+    e(\mathcal{k}) &= w(\mathcal{k}) - y(\mathcal{k})
+\end{align}
+Proporcionálna zložka $u_p(\mathcal{k}+1)$ teda
+\begin{align}
+    u_p(\mathcal{k}+1) &= r_0\, e(\mathcal{k})  
+\end{align}
+
+Obdobne je potrebné v kroku $\mathcal{k}$ mať k dispozícii hodnotu $e_i(\mathcal{k})$. Ako východisko máme skutočnosť, že
+\begin{align}
+    \dot e_i(t) &= e(t)
+\end{align}
+V zmysle tu používanej spätnej Eulerovej metódy numerickej integrácie, teda platí, že
+\begin{align}
+    e_i(k) &= e_i(k-1) + e(k)\, T_s
+\end{align}
+V kroku $\mathcal{k}$ máme k dispozícii $e(\mathcal{k})$, ako sme uviedli. Je zrejmé, že je potrebné mať k~dispozícii aj hodnotu $e_i(\mathcal{k}-1)$ (zapamätanú z predchádzajúceho kroku $\mathcal{k}-1$). Pri splnení týchto požiadaviek potom
+\begin{align}
+    u_i(\mathcal{k}+1) &= r_1\, e_i(\mathcal{k})
+\end{align}
+pričom samozrejme
+\begin{align}
+    e_i(\mathcal{k}) &= e_i(\mathcal{k}-1) + e(\mathcal{k})\, T_s
+\end{align}
+
+
+
+
+\subsubsection{Výsledný akčný zásah}
+
+Výsledný akčný zásah potom je
+\begin{subequations}
+\begin{align}
+    u(\mathcal{k}+1) 
+    &= r_0\, e(\mathcal{k}) + r_1\, e_i(\mathcal{k}) \\
+    &= r_0\, e(\mathcal{k}) + r_1\, \left( e_i(\mathcal{k}-1) + e(\mathcal{k})\, T_s \right) \\
+    &= r_0\, \left( w(\mathcal{k}) - y(\mathcal{k}) \right) + r_1\, \left( e_i(\mathcal{k}-1) + \left( w(\mathcal{k}) - y(\mathcal{k}) \right)\, T_s \right)
+\end{align}
+\end{subequations}
+
+
+
+
+\subsection{Implementácia}
+
+Funkcia \lstinline{control_law()} implementujúca uvedené je
+\vspace{-12pt}
+\lstinputlisting[   language=Matlab, 
+                    caption={\phantom{}},
+                    firstnumber=13,                    
+                    firstline=13, 
+                    lastline=30,
+                    ]{../ML/simNo5.m}
+
+\paragraph{Blok výpočtu akčného zásahu} 
+
+Blok výpočtu akčného zásahu potom používa uvedenú funkciu \lstinline{control_law()}.
+\vspace{-12pt}
+{\catcode`\-=12
+\lstinputlisting[   language=Matlab, 
+                    caption={\phantom{}},
+                    firstnumber=75,                    
+                    linerange={75-78, 81-82, 93-94, 102-106, },
+                    consecutivenumbers=false,
+                    ]{../ML/simNo5.m}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\end{document}

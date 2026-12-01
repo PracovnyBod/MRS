@@ -1,0 +1,1506 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="150mm"
+   height="200mm"
+   viewBox="0 0 150 200"
+   version="1.1"
+   id="svg8"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="simSch_v03.svg"
+   inkscape:export-filename="kyv_itt_f1.pdf"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <defs
+     id="defs2">
+    <inkscape:path-effect
+       effect="simplify"
+       id="path-effect8"
+       is_visible="true"
+       lpeversion="1.3"
+       threshold="31.435429"
+       steps="30.925"
+       smooth_angles="360"
+       helper_size="10.178571"
+       simplify_individual_paths="false"
+       simplify_just_coalesce="false" />
+    <inkscape:path-effect
+       effect="skeletal"
+       id="path-effect6"
+       is_visible="true"
+       lpeversion="1"
+       pattern="m 41.119874,233.61747 -1,-1"
+       copytype="repeated"
+       prop_scale="1"
+       scale_y_rel="false"
+       spacing="0.3"
+       normal_offset="0.5"
+       tang_offset="0"
+       prop_units="false"
+       vertical_pattern="false"
+       hide_knot="false"
+       fuse_tolerance="0" />
+    <inkscape:path-effect
+       effect="skeletal"
+       id="path-effect5"
+       is_visible="true"
+       lpeversion="1"
+       pattern="M 0,0 H 1"
+       copytype="repeated"
+       prop_scale="1"
+       scale_y_rel="false"
+       spacing="2.2"
+       normal_offset="0"
+       tang_offset="0"
+       prop_units="false"
+       vertical_pattern="false"
+       hide_knot="false"
+       fuse_tolerance="0" />
+    <inkscape:path-effect
+       effect="skeletal"
+       id="path-effect4"
+       is_visible="true"
+       lpeversion="1"
+       pattern="M 0,0 H 1"
+       copytype="repeated"
+       prop_scale="1.01"
+       scale_y_rel="false"
+       spacing="0.8"
+       normal_offset="0"
+       tang_offset="0"
+       prop_units="false"
+       vertical_pattern="true"
+       hide_knot="false"
+       fuse_tolerance="0" />
+    <inkscape:path-effect
+       effect="roughen"
+       id="path-effect3"
+       is_visible="false"
+       lpeversion="1.2"
+       global_randomize="1;262342600"
+       displace_x="0.03;1"
+       displace_y="0.166667;1"
+       method="size"
+       max_segment_size="0.1"
+       segments="11"
+       handles="along"
+       shift_nodes="true"
+       fixed_displacement="false"
+       spray_tool_friendly="false" />
+    <inkscape:path-effect
+       effect="roughen"
+       id="path-effect2"
+       is_visible="true"
+       lpeversion="1.2"
+       global_randomize="1;1"
+       displace_x="0.2;1"
+       displace_y="0.166667;1"
+       method="size"
+       max_segment_size="1"
+       segments="3"
+       handles="along"
+       shift_nodes="false"
+       fixed_displacement="false"
+       spray_tool_friendly="false" />
+    <inkscape:path-effect
+       effect="roughen"
+       id="path-effect1"
+       is_visible="true"
+       lpeversion="1.2"
+       global_randomize="1;1"
+       displace_x="0.0624045;1"
+       displace_y="0.244317;1"
+       method="size"
+       max_segment_size="0.187214"
+       segments="2"
+       handles="along"
+       shift_nodes="true"
+       fixed_displacement="false"
+       spray_tool_friendly="false" />
+    <marker
+       style="overflow:visible"
+       id="DotM"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="DotM"
+       inkscape:isstock="true">
+      <path
+         transform="matrix(0.4,0,0,0.4,2.96,0.4)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="m -2.5,-1 c 0,2.76 -2.24,5 -5,5 -2.76,0 -5,-2.24 -5,-5 0,-2.76 2.24,-5 5,-5 2.76,0 5,2.24 5,5 z"
+         id="path17790" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Lend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Lend"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path4560"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(-1.1,0,0,-1.1,-1.1,0)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Lstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Lstart"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path4557"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(1.1,0,0,1.1,1.1,0)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="EmptyDiamondS"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="EmptyDiamondS"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path4651"
+         d="M 0,-7.0710768 -7.0710894,0 0,7.0710589 7.0710462,0 Z"
+         style="fill:#ffffff;fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1"
+         transform="scale(0.2)"
+         inkscape:connector-curvature="0" />
+    </marker>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1.804555"
+     inkscape:cx="-5.5415324"
+     inkscape:cy="230.25067"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer1"
+     showgrid="true"
+     inkscape:showpageshadow="false"
+     inkscape:window-width="3765"
+     inkscape:window-height="1577"
+     inkscape:window-x="67"
+     inkscape:window-y="1113"
+     inkscape:window-maximized="1"
+     inkscape:snap-bbox="true"
+     inkscape:snap-intersection-paths="true"
+     inkscape:object-paths="true"
+     inkscape:snap-smooth-nodes="true"
+     inkscape:snap-bbox-midpoints="true"
+     inkscape:pagecheckerboard="0"
+     width="130mm"
+     height="30mm"
+     inkscape:deskcolor="#d1d1d1">
+    <inkscape:grid
+       type="xygrid"
+       id="grid4518"
+       units="mm"
+       spacingx="0.99999998"
+       spacingy="0.99999998"
+       visible="true"
+       originx="0"
+       originy="0" />
+  </sodipodi:namedview>
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(0,-247)">
+    <g
+       id="g13-9-2"
+       transform="rotate(120,23.625038,319.5792)">
+      <path
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 14.014907,253.08205 8.231938,-4.73155 9.954753,17.27901"
+         id="path11-2-4-4"
+         sodipodi:nodetypes="ccc" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path4992-0-3-7-6-7-4-1-2-2-9-1-2-8"
+         d="m 30.642599,261.99465 1.604243,3.67636"
+         style="fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path4992-0-7-7-8-1-2-7-6-3-1-54-2-4-6"
+         d="m 29.814548,262.48147 2.432294,3.18954"
+         style="fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+    <g
+       id="g13-9-2-3"
+       transform="rotate(-150,87.198531,291.28405)">
+      <path
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 92.055428,225.29938 -62.353829,36 2.499999,4.33013"
+         id="path11-2-4-4-3"
+         sodipodi:nodetypes="ccc" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path4992-0-3-7-6-7-4-1-2-2-9-1-2-8-4"
+         d="m 30.642599,261.99465 1.604243,3.67636"
+         style="fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path4992-0-7-7-8-1-2-7-6-3-1-54-2-4-6-1"
+         d="m 29.814548,262.48147 2.432294,3.18954"
+         style="fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+    <g
+       id="g13-9-2-3-0"
+       transform="rotate(-150,91.198531,290.21225)">
+      <path
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 86.591325,223.83527 -58.889728,34 4.500001,7.79424"
+         id="path11-2-4-4-3-2"
+         sodipodi:nodetypes="ccc" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path4992-0-3-7-6-7-4-1-2-2-9-1-2-8-4-8"
+         d="m 30.642599,261.99465 1.604243,3.67636"
+         style="fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path4992-0-7-7-8-1-2-7-6-3-1-54-2-4-6-1-6"
+         d="m 29.814548,262.48147 2.432294,3.18954"
+         style="fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+    <g
+       id="g13-9-2-3-3"
+       transform="matrix(-0.8660254,0.5,0.5,0.8660254,34.072646,89.857297)">
+      <path
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 93.287478,223.43336 -64.085881,37 3.000001,5.19615"
+         id="path11-2-4-4-3-8"
+         sodipodi:nodetypes="ccc" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path4992-0-3-7-6-7-4-1-2-2-9-1-2-8-4-7"
+         d="m 30.642599,261.99465 1.604243,3.67636"
+         style="fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path4992-0-7-7-8-1-2-7-6-3-1-54-2-4-6-1-4"
+         d="m 29.814548,262.48147 2.432294,3.18954"
+         style="fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 7.0000001,339 v 17"
+       id="path7-9-8-24-1-2"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 2,315 0,52"
+       id="path7-9-8-24-1-2-1"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 83.000001,328.5 0,22.5"
+       id="path7-9-8-24-1-2-1-1"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 7,370 v 1"
+       id="path7-9-8-24-1-2-8"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,334 H 7.0000001 v 5"
+       id="path7-9-8-24-1-5-3"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,358 H 7 v 5"
+       id="path7-9-8-24-1-5-3-1"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,365 H 7 v 5"
+       id="path7-9-8-24-1-5-3-1-2"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,318 H 7.0000002 v 5"
+       id="path7-9-8-24-1-5-3-5"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,310 H 2 v 5"
+       id="path7-9-8-24-1-5-3-5-2"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 93.00001,328 H 82.999992 v 5"
+       id="path7-9-8-24-1-5-3-5-2-8"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,260 H 2 v 5"
+       id="path7-9-8-24-1-5-3-5-2-7"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,372 H 2.0000001 v -5"
+       id="path7-9-8-24-1-5-3-5-2-5"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 93.000001,356 h -10 v -5"
+       id="path7-9-8-24-1-5-3-5-2-5-5"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,308 H 2.0000001 v -5"
+       id="path7-9-8-24-1-5-3-5-2-5-2"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,333 H 7.0000002 v -5"
+       id="path7-9-8-24-1-5-7-6"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 7.0000002,323 v 5"
+       id="path7-9-8-24-1-2-9"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,357 H 7.0000002 v -5"
+       id="path7-9-8-24-1-5-7-7"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,364 H 7 v -5"
+       id="path7-9-8-24-1-5-7-7-1"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,371 H 7.0000001 v -5"
+       id="path7-9-8-24-1-5-7-7-1-9"
+       sodipodi:nodetypes="ccc" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="3.0000002"
+       y="314"
+       id="text4912-4-7-4-4-53-5-3-8"><tspan
+         sodipodi:role="line"
+         x="3.0000002"
+         y="314"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4">Krok 1</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="3"
+       y="264"
+       id="text4912-4-7-4-4-53-5-3-8-11"><tspan
+         sodipodi:role="line"
+         x="3"
+         y="264"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-5">Krok 0</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="8"
+       y="338"
+       id="text4912-4-7-4-4-53-5-3-8-1"><tspan
+         sodipodi:role="line"
+         x="8"
+         y="338"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4">Blok riadeného systému (RS)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="8"
+       y="362"
+       id="text4912-4-7-4-4-53-5-3-8-1-2"><tspan
+         sodipodi:role="line"
+         x="8"
+         y="362"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-7">Blok logovania dát</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,294 H 7.0000001 v 5"
+       id="path7-9-8-24-1-5-3-1-8"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,300 H 7.0000001 v -5"
+       id="path7-9-8-24-1-5-7-7-1-7"
+       sodipodi:nodetypes="ccc" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="8"
+       y="298"
+       id="text4912-4-7-4-4-53-5-3-8-1-2-4"><tspan
+         sodipodi:role="line"
+         x="8"
+         y="298"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-7-27">Blok logovania (dostupných) dát</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="8"
+       y="369"
+       id="text4912-4-7-4-4-53-5-3-8-1-2-2"><tspan
+         sodipodi:role="line"
+         x="8"
+         y="369"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-7-2">Blok akčného zásahu</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="8"
+       y="322"
+       id="text4912-4-7-4-4-53-5-3-8-1-6"><tspan
+         sodipodi:role="line"
+         x="8"
+         y="322"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1">Blok časových premenných</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="8"
+       y="327"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9"><tspan
+         sodipodi:role="line"
+         x="8"
+         y="327"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2">• čas(<tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:DutchCalligraphic;-inkscape-font-specification:DutchCalligraphic"
+   id="tspan4">k</tspan>) = čas(<tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:DutchCalligraphic;-inkscape-font-specification:DutchCalligraphic"
+   id="tspan5">k</tspan>−1) + Ts</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="8"
+       y="331"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9-1"><tspan
+         sodipodi:role="line"
+         x="8"
+         y="331"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2-89">• interval simulácie: [čas(<tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:DutchCalligraphic;-inkscape-font-specification:DutchCalligraphic"
+   id="tspan4-2">k</tspan>),  čas(<tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:DutchCalligraphic;-inkscape-font-specification:DutchCalligraphic"
+   id="tspan9">k</tspan>)+Ts]</tspan></text>
+    <path
+       style="display:inline;fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,268 H 7.0000001 v 5"
+       id="path7-9-8-24-1-5-3-5-1"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="display:inline;fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,278 H 7.0000002 v -5"
+       id="path7-9-8-24-1-5-7-6-4"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="display:inline;fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 7.0000001,273 v 5"
+       id="path7-9-8-24-1-2-9-2"
+       sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="7.999999"
+       y="272"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-2"><tspan
+         sodipodi:role="line"
+         x="7.999999"
+         y="272"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-21">Blok časových premenných</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="8"
+       y="276"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9-6"><tspan
+         sodipodi:role="line"
+         x="8"
+         y="276"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2-85">• čas = 0 (začiatok)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="8"
+       y="343"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9-8"><tspan
+         sodipodi:role="line"
+         x="8"
+         y="343"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2-8">• vstupy RS: nadobudnutie</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="8"
+       y="351"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9-8-8"><tspan
+         sodipodi:role="line"
+         x="8"
+         y="351"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2-8-2">• výstupy RS: čítanie hodnôt </tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="8"
+       y="355"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9-8-8-5"><tspan
+         sodipodi:role="line"
+         x="8"
+         y="355"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2-8-2-5">• <tspan
+   style="font-style:oblique;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans Oblique'"
+   id="tspan1">simulácia RS</tspan></tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="8"
+       y="347"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9-8-9"><tspan
+         sodipodi:role="line"
+         x="8"
+         y="347"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2-8-4">• vstupy RS: odoslanie/zápis</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 7.0000001,306 v 1"
+       id="path7-9-8-24-1-2-8-9"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,301 H 7.0000001 v 5"
+       id="path7-9-8-24-1-5-3-1-2-3"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,307 H 7.0000001 v -5"
+       id="path7-9-8-24-1-5-7-7-1-9-1"
+       sodipodi:nodetypes="ccc" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="7.999999"
+       y="305"
+       id="text4912-4-7-4-4-53-5-3-8-1-2-2-9"><tspan
+         sodipodi:role="line"
+         x="7.999999"
+         y="305"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-7-2-8">Blok akčného zásahu</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 7.0000001,284 v 8"
+       id="path7-9-8-24-1-2-6"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,279 H 7.0000001 v 5"
+       id="path7-9-8-24-1-5-3-18"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,293 H 7.0000002 v -5"
+       id="path7-9-8-24-1-5-7-7-9"
+       sodipodi:nodetypes="ccc" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="7.999999"
+       y="283"
+       id="text4912-4-7-4-4-53-5-3-8-1-27"><tspan
+         sodipodi:role="line"
+         x="7.999999"
+         y="283"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-9">Blok riadeného systému (RS)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="8"
+       y="287"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9-8-8-1"><tspan
+         sodipodi:role="line"
+         x="8"
+         y="287"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2-8-2-2">• výstupy RS: stanovenie hodnôt </tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="8"
+       y="291"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9-8-8-5-3"><tspan
+         sodipodi:role="line"
+         x="8"
+         y="291"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2-8-2-5-3">• <tspan
+   style="font-style:oblique;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans Oblique'"
+   id="tspan1-4">simulácia RS: (zač. podm.)</tspan></tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 2,265 0,42"
+       id="path7-9-8-24-1-2-1-6"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#b2b2b2;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:0.80000001,0.80000001;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 82.000001,248 0,188"
+       id="path7-9-8-24-1-2-1-6-9"
+       sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="2"
+       y="251"
+       id="text4912-4-7-4-4-53-5-3-8-11-7"><tspan
+         sodipodi:role="line"
+         x="2"
+         y="251"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-5-1">Riadiaci systém</tspan><tspan
+         sodipodi:role="line"
+         x="2"
+         y="254.52779"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan7">(iteratívny algoritmus)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#7f7f7f;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="62"
+       y="287.01746"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9-8-6-5"><tspan
+         sodipodi:role="line"
+         x="62"
+         y="287.01746"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;fill:#7f7f7f;fill-opacity:1;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2-8-8-2">y(<tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:DutchCalligraphic;-inkscape-font-specification:DutchCalligraphic;fill:#7f7f7f;fill-opacity:1"
+   id="tspan6-7">k</tspan>)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#7f7f7f;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="54"
+       y="351"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9-8-6-5-2"><tspan
+         sodipodi:role="line"
+         x="54"
+         y="351"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;fill:#7f7f7f;fill-opacity:1;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2-8-8-2-2">y(<tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:DutchCalligraphic;-inkscape-font-specification:DutchCalligraphic;fill:#7f7f7f;fill-opacity:1"
+   id="tspan6-7-1">k</tspan>)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#808080;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="62"
+       y="291"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9-8-6-5-1"><tspan
+         sodipodi:role="line"
+         x="62"
+         y="291"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;fill:#808080;fill-opacity:1;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2-8-8-2-4">y(<tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:DutchCalligraphic;-inkscape-font-specification:DutchCalligraphic;fill:#808080;fill-opacity:1"
+   id="tspan6-7-2">k</tspan>+1)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#808080;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="54"
+       y="355"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9-8-6-5-1-4"><tspan
+         sodipodi:role="line"
+         x="54"
+         y="355"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;fill:#808080;fill-opacity:1;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2-8-8-2-4-55">y(<tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:DutchCalligraphic;-inkscape-font-specification:DutchCalligraphic;fill:#808080;fill-opacity:1"
+   id="tspan6-7-2-1">k</tspan>+1)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="82.918869"
+       y="251"
+       id="text4912-4-7-4-4-53-5-3-8-11-7-2"><tspan
+         sodipodi:role="line"
+         x="82.918869"
+         y="251"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-5-1-2">Riadený systém</tspan><tspan
+         sodipodi:role="line"
+         x="82.918869"
+         y="254.52779"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan7-1">(simulovaný)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#808080;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="61.787277"
+       y="304.73962"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9-8-6-5-1-8"><tspan
+         sodipodi:role="line"
+         x="61.787277"
+         y="304.73962"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;fill:#808080;fill-opacity:1;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2-8-8-2-4-5">u(<tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:DutchCalligraphic;-inkscape-font-specification:DutchCalligraphic;fill:#808080;fill-opacity:1"
+   id="tspan6-7-2-7">k</tspan>+1)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#7f7f7f;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="54"
+       y="343"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9-8-6-5-9"><tspan
+         sodipodi:role="line"
+         x="54"
+         y="343"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;fill:#7f7f7f;fill-opacity:1;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2-8-8-2-48">u(<tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:DutchCalligraphic;-inkscape-font-specification:DutchCalligraphic;fill:#7f7f7f;fill-opacity:1"
+   id="tspan6-7-8">k</tspan>)</tspan></text>
+    <g
+       id="g13-9-2-1-8"
+       transform="rotate(69.927425,-11.464606,331.20881)"
+       style="stroke:#7f7f7f;stroke-opacity:1">
+      <path
+         style="fill:none;fill-opacity:1;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m -18.441711,240.44786 c 32.855361,6.51625 41.825136,6.3388 46.785588,21.876"
+         id="path11-2-4-4-1-2-7"
+         sodipodi:nodetypes="cc" />
+      <g
+         id="g3"
+         transform="rotate(30,30.440115,266.81966)">
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+           d="m 26.376818,263.9743 5.602409,5.62848"
+           id="path11-2-4-4-1-5"
+           sodipodi:nodetypes="cc" />
+        <path
+           sodipodi:nodetypes="cc"
+           inkscape:connector-curvature="0"
+           id="path4992-0-3-7-6-7-4-1-2-2-9-1-2-8-52-6"
+           d="m 29.532579,266.49527 2.501092,3.13589"
+           style="fill:none;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+        <path
+           sodipodi:nodetypes="cc"
+           inkscape:connector-curvature="0"
+           id="path4992-0-7-7-8-1-2-7-6-3-1-54-2-4-6-7-1"
+           d="m 28.858741,267.17982 3.17493,2.45134"
+           style="fill:none;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      </g>
+    </g>
+    <g
+       id="g13-9-2-1-8-7"
+       transform="rotate(69.927425,-5.5773046,326.6781)"
+       style="stroke:#7f7f7f;stroke-opacity:1">
+      <path
+         style="fill:none;fill-opacity:1;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 2.2219789,247.99848 c 19.8148031,4.04643 23.0678721,3.76868 26.1218981,14.32538"
+         id="path11-2-4-4-1-2-7-7"
+         sodipodi:nodetypes="cc" />
+      <g
+         id="g3-9"
+         transform="rotate(30,30.440115,266.81966)">
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+           d="m 26.376818,263.9743 5.602409,5.62848"
+           id="path11-2-4-4-1-5-3"
+           sodipodi:nodetypes="cc" />
+        <path
+           sodipodi:nodetypes="cc"
+           inkscape:connector-curvature="0"
+           id="path4992-0-3-7-6-7-4-1-2-2-9-1-2-8-52-6-1"
+           d="m 29.532579,266.49527 2.501092,3.13589"
+           style="fill:none;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+        <path
+           sodipodi:nodetypes="cc"
+           inkscape:connector-curvature="0"
+           id="path4992-0-7-7-8-1-2-7-6-3-1-54-2-4-6-7-1-9"
+           d="m 28.858741,267.17982 3.17493,2.45134"
+           style="fill:none;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      </g>
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="83"
+       y="322"
+       id="text4912-4-7-4-4-53-5-3-8-11-7-2-9"><tspan
+         sodipodi:role="line"
+         x="83"
+         y="322"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan7-1-7">ODE solver</tspan><tspan
+         sodipodi:role="line"
+         x="83"
+         y="325.52777"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan3">(všeobecný)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="84"
+       y="339.41248"
+       id="text4912-4-7-4-4-53-5-3-8-11-7-2-9-5"><tspan
+         sodipodi:role="line"
+         x="84"
+         y="339.41248"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;font-family:'Latin Modern Mono';-inkscape-font-specification:'Latin Modern Mono';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan7-1-7-4">[t, x] = odeS(fcnF(t, x, <tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Latin Modern Mono Light';-inkscape-font-specification:'Latin Modern Mono Light, '"
+   id="tspan2">u</tspan>), init, time)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="85"
+       y="343"
+       id="text4912-4-7-4-4-53-5-3-8-11-7-2-9-5-2"><tspan
+         sodipodi:role="line"
+         x="85"
+         y="343"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;font-family:'Latin Modern Mono';-inkscape-font-specification:'Latin Modern Mono';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan7-1-7-4-4">y = x(end)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#808080;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="54"
+       y="369"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9-8-6-5-1-8-9"><tspan
+         sodipodi:role="line"
+         x="54"
+         y="369"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;fill:#808080;fill-opacity:1;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2-8-8-2-4-5-0">u(<tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:DutchCalligraphic;-inkscape-font-specification:DutchCalligraphic;fill:#808080;fill-opacity:1"
+   id="tspan6-7-2-7-0">k</tspan>+1)</tspan></text>
+    <g
+       id="g13-9-2-1"
+       transform="rotate(120,5.1498298,351.5792)">
+      <path
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 14.014907,253.08205 8.231938,-4.73155 9.954753,17.27901"
+         id="path11-2-4-4-38"
+         sodipodi:nodetypes="ccc" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path4992-0-3-7-6-7-4-1-2-2-9-1-2-8-9"
+         d="m 30.642599,261.99465 1.604243,3.67636"
+         style="fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path4992-0-7-7-8-1-2-7-6-3-1-54-2-4-6-3"
+         d="m 29.814548,262.48147 2.432294,3.18954"
+         style="fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+    <g
+       id="g13-9-2-3-4"
+       transform="rotate(-150,95.772906,323.28405)">
+      <path
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 92.055428,225.29938 -62.353829,36 2.499999,4.33013"
+         id="path11-2-4-4-3-4"
+         sodipodi:nodetypes="ccc" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path4992-0-3-7-6-7-4-1-2-2-9-1-2-8-4-6"
+         d="m 30.642599,261.99465 1.604243,3.67636"
+         style="fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path4992-0-7-7-8-1-2-7-6-3-1-54-2-4-6-1-0"
+         d="m 29.814548,262.48147 2.432294,3.18954"
+         style="fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+    <g
+       id="g13-9-2-3-0-6"
+       transform="rotate(-150,99.772906,322.21225)">
+      <path
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 86.591325,223.83527 -58.889728,34 4.500001,7.79424"
+         id="path11-2-4-4-3-2-6"
+         sodipodi:nodetypes="ccc" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path4992-0-3-7-6-7-4-1-2-2-9-1-2-8-4-8-1"
+         d="m 30.642599,261.99465 1.604243,3.67636"
+         style="fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path4992-0-7-7-8-1-2-7-6-3-1-54-2-4-6-1-6-8"
+         d="m 29.814548,262.48147 2.432294,3.18954"
+         style="fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+    <g
+       id="g13-9-2-3-3-4"
+       transform="matrix(-0.8660254,0.5,0.5,0.8660254,34.072646,153.85729)">
+      <path
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 93.287478,223.43336 -64.085881,37 3.000001,5.19615"
+         id="path11-2-4-4-3-8-9"
+         sodipodi:nodetypes="ccc" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path4992-0-3-7-6-7-4-1-2-2-9-1-2-8-4-7-6"
+         d="m 30.642599,261.99465 1.604243,3.67636"
+         style="fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path4992-0-7-7-8-1-2-7-6-3-1-54-2-4-6-1-4-3"
+         d="m 29.814548,262.48147 2.432294,3.18954"
+         style="fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 7,403 v 17"
+       id="path7-9-8-24-1-2-7"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 2,379 v 52"
+       id="path7-9-8-24-1-2-1-8"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 83.000001,392.5 V 415"
+       id="path7-9-8-24-1-2-1-1-8"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 7,434 v 1"
+       id="path7-9-8-24-1-2-8-2"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,398 H 7 v 5"
+       id="path7-9-8-24-1-5-3-9"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,422 H 7 v 5"
+       id="path7-9-8-24-1-5-3-1-1"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,429 H 7 v 5"
+       id="path7-9-8-24-1-5-3-1-2-35"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,382 H 7 v 5"
+       id="path7-9-8-24-1-5-3-5-9"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,374 H 2 v 5"
+       id="path7-9-8-24-1-5-3-5-2-84"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 93.00001,392 H 82.999992 v 5"
+       id="path7-9-8-24-1-5-3-5-2-8-0"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,436 H 2 v -5"
+       id="path7-9-8-24-1-5-3-5-2-5-7"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 93.000001,420 h -10 v -5"
+       id="path7-9-8-24-1-5-3-5-2-5-5-6"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,397 H 7 v -5"
+       id="path7-9-8-24-1-5-7-6-3"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 7,387 v 5"
+       id="path7-9-8-24-1-2-9-6"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,421 H 7 v -5"
+       id="path7-9-8-24-1-5-7-7-15"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,428 H 7 v -5"
+       id="path7-9-8-24-1-5-7-7-1-4"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 12,435 H 7 v -5"
+       id="path7-9-8-24-1-5-7-7-1-9-2"
+       sodipodi:nodetypes="ccc" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="3"
+       y="378"
+       id="text4912-4-7-4-4-53-5-3-8-0"><tspan
+         sodipodi:role="line"
+         x="3"
+         y="378"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-9">Krok 2</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="8"
+       y="402"
+       id="text4912-4-7-4-4-53-5-3-8-1-7"><tspan
+         sodipodi:role="line"
+         x="8"
+         y="402"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-3">Blok riadeného systému (RS)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="8"
+       y="426"
+       id="text4912-4-7-4-4-53-5-3-8-1-2-7"><tspan
+         sodipodi:role="line"
+         x="8"
+         y="426"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-7-26">Blok logovania dát</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="8"
+       y="433"
+       id="text4912-4-7-4-4-53-5-3-8-1-2-2-0"><tspan
+         sodipodi:role="line"
+         x="8"
+         y="433"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-7-2-1">Blok akčného zásahu</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="8"
+       y="386"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-6"><tspan
+         sodipodi:role="line"
+         x="8"
+         y="386"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-5">Blok časových premenných</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="8"
+       y="391"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9-7"><tspan
+         sodipodi:role="line"
+         x="8"
+         y="391"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2-5">• čas(<tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:DutchCalligraphic;-inkscape-font-specification:DutchCalligraphic"
+   id="tspan4-4">k</tspan>) = čas(<tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:DutchCalligraphic;-inkscape-font-specification:DutchCalligraphic"
+   id="tspan5-1">k</tspan>−1) + Ts</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="8"
+       y="395"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9-1-2"><tspan
+         sodipodi:role="line"
+         x="8"
+         y="395"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2-89-0">• interval simulácie: [čas(<tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:DutchCalligraphic;-inkscape-font-specification:DutchCalligraphic"
+   id="tspan4-2-0">k</tspan>),  čas(<tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:DutchCalligraphic;-inkscape-font-specification:DutchCalligraphic"
+   id="tspan10">k</tspan>)+Ts]</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="8"
+       y="407"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9-8-1"><tspan
+         sodipodi:role="line"
+         x="8"
+         y="407"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2-8-46">• vstupy RS: nadobudnutie</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="1"
+       y="439"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9-8-1-9"><tspan
+         sodipodi:role="line"
+         x="1"
+         y="439"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2-8-46-8">•</tspan><tspan
+         sodipodi:role="line"
+         x="1"
+         y="442.17499"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan6">•</tspan><tspan
+         sodipodi:role="line"
+         x="1"
+         y="445.35001"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan8">• </tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="8"
+       y="415"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9-8-8-0"><tspan
+         sodipodi:role="line"
+         x="8"
+         y="415"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2-8-2-7">• výstupy RS: čítanie hodnôt </tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="8"
+       y="419"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9-8-8-5-1"><tspan
+         sodipodi:role="line"
+         x="8"
+         y="419"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2-8-2-5-7">• <tspan
+   style="font-style:oblique;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans Oblique'"
+   id="tspan1-7">simulácia RS</tspan></tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="8"
+       y="411"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9-8-9-7"><tspan
+         sodipodi:role="line"
+         x="8"
+         y="411"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2-8-4-7">• vstupy RS: odoslanie/zápis</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#7f7f7f;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="54"
+       y="415"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9-8-6-5-2-3"><tspan
+         sodipodi:role="line"
+         x="54"
+         y="415"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;fill:#7f7f7f;fill-opacity:1;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2-8-8-2-2-3">y(<tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:DutchCalligraphic;-inkscape-font-specification:DutchCalligraphic;fill:#7f7f7f;fill-opacity:1"
+   id="tspan6-7-1-5">k</tspan>)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#808080;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="54"
+       y="419"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9-8-6-5-1-4-9"><tspan
+         sodipodi:role="line"
+         x="54"
+         y="419"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;fill:#808080;fill-opacity:1;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2-8-8-2-4-55-9">y(<tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:DutchCalligraphic;-inkscape-font-specification:DutchCalligraphic;fill:#808080;fill-opacity:1"
+   id="tspan6-7-2-1-8">k</tspan>+1)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#7f7f7f;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="54"
+       y="407"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9-8-6-5-9-1"><tspan
+         sodipodi:role="line"
+         x="54"
+         y="407"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;fill:#7f7f7f;fill-opacity:1;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2-8-8-2-48-8">u(<tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:DutchCalligraphic;-inkscape-font-specification:DutchCalligraphic;fill:#7f7f7f;fill-opacity:1"
+   id="tspan6-7-8-2">k</tspan>)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="83"
+       y="386"
+       id="text4912-4-7-4-4-53-5-3-8-11-7-2-9-6"><tspan
+         sodipodi:role="line"
+         x="83"
+         y="386"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan7-1-7-6">ODE solver</tspan><tspan
+         sodipodi:role="line"
+         x="83"
+         y="389.52777"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan3-0">(všeobecný)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="84"
+       y="403.41248"
+       id="text4912-4-7-4-4-53-5-3-8-11-7-2-9-5-3"><tspan
+         sodipodi:role="line"
+         x="84"
+         y="403.41248"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;font-family:'Latin Modern Mono';-inkscape-font-specification:'Latin Modern Mono';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan7-1-7-4-8">[t, x] = odeS(fcnF(t, x, <tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Latin Modern Mono Light';-inkscape-font-specification:'Latin Modern Mono Light, '"
+   id="tspan2-0">u</tspan>), init, time)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="85"
+       y="407"
+       id="text4912-4-7-4-4-53-5-3-8-11-7-2-9-5-2-1"><tspan
+         sodipodi:role="line"
+         x="85"
+         y="407"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;font-family:'Latin Modern Mono';-inkscape-font-specification:'Latin Modern Mono';text-align:start;text-anchor:start;stroke-width:0.264583"
+         id="tspan7-1-7-4-4-2">y = x(end)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;line-height:100%;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;display:inline;fill:#808080;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="54"
+       y="433"
+       id="text4912-4-7-4-4-53-5-3-8-1-6-9-8-6-5-1-8-9-5"><tspan
+         sodipodi:role="line"
+         x="54"
+         y="433"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:start;text-anchor:start;fill:#808080;fill-opacity:1;stroke-width:0.264583"
+         id="tspan1374-6-5-4-4-1-2-8-8-2-4-5-0-0">u(<tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:DutchCalligraphic;-inkscape-font-specification:DutchCalligraphic;fill:#808080;fill-opacity:1"
+   id="tspan6-7-2-7-0-9">k</tspan>+1)</tspan></text>
+    <g
+       id="g13-9-2-1-8-7-7"
+       transform="rotate(69.927425,-51.286181,358.68043)"
+       style="stroke:#7f7f7f;stroke-opacity:1">
+      <path
+         style="fill:none;fill-opacity:1;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="M -0.83395003,256.50361 C 16.596659,255.42016 26.797248,257.01817 28.343877,262.32386"
+         id="path11-2-4-4-1-2-7-7-8"
+         sodipodi:nodetypes="cc" />
+      <g
+         id="g3-9-3"
+         transform="rotate(30,30.440115,266.81966)">
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+           d="m 26.376818,263.9743 5.602409,5.62848"
+           id="path11-2-4-4-1-5-3-5"
+           sodipodi:nodetypes="cc" />
+        <path
+           sodipodi:nodetypes="cc"
+           inkscape:connector-curvature="0"
+           id="path4992-0-3-7-6-7-4-1-2-2-9-1-2-8-52-6-1-1"
+           d="m 29.532579,266.49527 2.501092,3.13589"
+           style="fill:none;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+        <path
+           sodipodi:nodetypes="cc"
+           inkscape:connector-curvature="0"
+           id="path4992-0-7-7-8-1-2-7-6-3-1-54-2-4-6-7-1-9-2"
+           d="m 28.858741,267.17982 3.17493,2.45134"
+           style="fill:none;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      </g>
+    </g>
+    <g
+       id="g13-9-2-1-8-7-7-1"
+       transform="rotate(69.927425,-57.467,362.98915)"
+       style="stroke:#7f7f7f;stroke-opacity:1">
+      <path
+         style="fill:none;fill-opacity:1;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m -22.090073,248.7232 c 37.931833,1.08446 47.140527,3.01396 50.43395,13.60066"
+         id="path11-2-4-4-1-2-7-7-8-6"
+         sodipodi:nodetypes="cc" />
+      <g
+         id="g3-9-3-4"
+         transform="rotate(30,30.440115,266.81966)">
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+           d="m 26.376818,263.9743 5.602409,5.62848"
+           id="path11-2-4-4-1-5-3-5-0"
+           sodipodi:nodetypes="cc" />
+        <path
+           sodipodi:nodetypes="cc"
+           inkscape:connector-curvature="0"
+           id="path4992-0-3-7-6-7-4-1-2-2-9-1-2-8-52-6-1-1-6"
+           d="m 29.532579,266.49527 2.501092,3.13589"
+           style="fill:none;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+        <path
+           sodipodi:nodetypes="cc"
+           inkscape:connector-curvature="0"
+           id="path4992-0-7-7-8-1-2-7-6-3-1-54-2-4-6-7-1-9-2-1"
+           d="m 28.858741,267.17982 3.17493,2.45134"
+           style="fill:none;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      </g>
+    </g>
+    <g
+       id="g13-9-2-1-8-7-1"
+       transform="rotate(69.927425,9.3507556,292.23565)"
+       style="stroke:#7f7f7f;stroke-opacity:1">
+      <path
+         style="fill:none;fill-opacity:1;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 21.848986,241.50127 c 2.724369,10.02626 13.261682,5.77397 10.090305,20.28037"
+         id="path11-2-4-4-1-2-7-7-4"
+         sodipodi:nodetypes="cc" />
+      <g
+         id="g3-9-39"
+         transform="rotate(56.051948,31.217698,268.103)">
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:0.40000001,0.40000001;stroke-dashoffset:0;stroke-opacity:1"
+           d="m 26.376818,263.9743 5.602409,5.62848"
+           id="path11-2-4-4-1-5-3-8"
+           sodipodi:nodetypes="cc" />
+        <path
+           sodipodi:nodetypes="cc"
+           inkscape:connector-curvature="0"
+           id="path4992-0-3-7-6-7-4-1-2-2-9-1-2-8-52-6-1-8"
+           d="m 29.532579,266.49527 2.501092,3.13589"
+           style="fill:none;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+        <path
+           sodipodi:nodetypes="cc"
+           inkscape:connector-curvature="0"
+           id="path4992-0-7-7-8-1-2-7-6-3-1-54-2-4-6-7-1-9-0"
+           d="m 28.858741,267.17982 3.17493,2.45134"
+           style="fill:none;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      </g>
+    </g>
+    <g
+       id="g13-9-2-1-8-7-1-7"
+       transform="rotate(69.927425,-36.871167,323.19128)"
+       style="stroke:#7f7f7f;stroke-opacity:1">
+      <path
+         style="fill:none;fill-opacity:1;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 20.138063,247.89815 c 1.697774,7.00839 13.198739,6.26081 11.801228,13.88349"
+         id="path11-2-4-4-1-2-7-7-4-7"
+         sodipodi:nodetypes="cc" />
+      <g
+         id="g3-9-39-8"
+         transform="rotate(56.051948,31.217698,268.103)">
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+           d="m 26.376818,263.9743 5.602409,5.62848"
+           id="path11-2-4-4-1-5-3-8-3"
+           sodipodi:nodetypes="cc" />
+        <path
+           sodipodi:nodetypes="cc"
+           inkscape:connector-curvature="0"
+           id="path4992-0-3-7-6-7-4-1-2-2-9-1-2-8-52-6-1-8-8"
+           d="m 29.532579,266.49527 2.501092,3.13589"
+           style="fill:none;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+        <path
+           sodipodi:nodetypes="cc"
+           inkscape:connector-curvature="0"
+           id="path4992-0-7-7-8-1-2-7-6-3-1-54-2-4-6-7-1-9-0-3"
+           d="m 28.858741,267.17982 3.17493,2.45134"
+           style="fill:none;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      </g>
+    </g>
+    <g
+       id="g13-9-2-1-8-7-1-7-1"
+       transform="rotate(69.927425,-82.692004,355.0586)"
+       style="stroke:#7f7f7f;stroke-opacity:1">
+      <path
+         style="fill:none;fill-opacity:1;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 20.138063,247.89815 c 1.697774,7.00839 13.198739,6.26081 11.801228,13.88349"
+         id="path11-2-4-4-1-2-7-7-4-7-0"
+         sodipodi:nodetypes="cc" />
+      <g
+         id="g3-9-39-8-7"
+         transform="rotate(56.051948,31.217698,268.103)">
+        <path
+           style="fill:#000000;fill-opacity:1;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+           d="m 26.376818,263.9743 5.602409,5.62848"
+           id="path11-2-4-4-1-5-3-8-3-3"
+           sodipodi:nodetypes="cc" />
+        <path
+           sodipodi:nodetypes="cc"
+           inkscape:connector-curvature="0"
+           id="path4992-0-3-7-6-7-4-1-2-2-9-1-2-8-52-6-1-8-8-4"
+           d="m 29.532579,266.49527 2.501092,3.13589"
+           style="fill:none;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+        <path
+           sodipodi:nodetypes="cc"
+           inkscape:connector-curvature="0"
+           id="path4992-0-7-7-8-1-2-7-6-3-1-54-2-4-6-7-1-9-0-3-9"
+           d="m 28.858741,267.17982 3.17493,2.45134"
+           style="fill:none;stroke:#7f7f7f;stroke-width:0.2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      </g>
+    </g>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Layer 2"
+     style="display:none" />
+</svg>
